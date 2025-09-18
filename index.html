@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Deogam Traders — Logistics Connector</title>
+  <meta name="description" content="Deogam Traders — Your trusted shipping and transport connector" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#0b74da;
+      --dark:#0a2540;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f5f8ff;
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial; margin:0; background:var(--bg); color:var(--dark); -webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(90deg,var(--primary), #0a9ed8); color:white; padding:22px 18px; display:flex; align-items:center; justify-content:space-between; gap:20px}
+    .logo{display:flex; align-items:center; gap:12px}
+    .logo .mark{width:48px;height:48px;border-radius:10px;background:rgba(255,255,255,0.14);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{color:rgba(255,255,255,0.95); margin-left:14px; text-decoration:none; font-weight:600}
+    .container{max-width:1100px;margin:26px auto;padding:0 16px}
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:26px; align-items:center}
+    .card{background:var(--card); padding:20px; border-radius:var(--radius); box-shadow:0 6px 18px rgba(14,30,37,0.06)}
+    h1{margin:0 0 8px;font-size:28px}
+    p.lead{color:var(--muted); margin:0 0 18px}
+
+    .features{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:18px}
+    .feature{padding:18px; border-radius:10px; background:linear-gradient(180deg,#ffffff 0%, #fbfdff 100%);}
+    .partners{display:flex; gap:10px; flex-wrap:wrap}
+    .partner-chip{background:#fff; padding:8px 12px; border-radius:8px; box-shadow:0 4px 12px rgba(10,20,30,0.03);}
+
+    footer{margin-top:28px; padding:20px 16px; text-align:center; color:var(--muted)}
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+    .mt{margin-top:16px}
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr; }
+      .features{grid-template-columns:repeat(2,1fr)}
+      .grid-2{grid-template-columns:1fr}
+    }
+    @media(max-width:520px){
+      .features{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="mark">DT</div>
+    <div>
+      <div style="font-weight:700">Deogam Traders</div>
+      <div style="font-size:13px;color:rgba(255,255,255,0.9)">Logistics • Shipping • Connector</div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#book">Booking</a>
+    <a href="#how">How it Works</a>
+    <a href="#partner">Partner</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div>
+      <div class="card">
+        <h1>Affordable & Reliable Shipping — Deogam Traders</h1>
+        <p class="lead">We connect Transporters and Customers — Your goods delivered on time, at the right price. No hassles, just book and we arrange the vehicle.</p>
+
+        <div class="grid-2">
+          <div>
+            <h3 style="margin:0 0 8px">Why Deogam Traders?</h3>
+            <ul style="padding-left:18px; color:var(--muted); margin:0">
+              <li>On-demand transporter network</li>
+              <li>Transparent rates — commission upfront</li>
+              <li>Pickup & door-to-door delivery</li>
+            </ul>
+          </div>
+          <div style="text-align:right">
+            <div class="small">Need help? WhatsApp:</div>
+            <div style="font-weight:700; margin-top:6px">+91-XXXXXXXXXX</div>
+            <div class="mt small">Email: hello@deogamtraders.example</div>
+          </div>
+        </div>
+
+        <div class="features mt">
+          <div class="feature">
+            <strong>Local Trucks</strong>
+            <p class="small">Tempo / Truck / Tata 407 — local partners</p>
+          </div>
+          <div class="feature">
+            <strong>Pan-India Coverage</strong>
+            <p class="small">Delhi ↔ Mumbai ↔ Kolkata ↔ Chennai</p>
+          </div>
+          <div class="feature">
+            <strong>Flexible Payments</strong>
+            <p class="small">UPI / Bank Transfer / Cash on Delivery (arranged)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking form card -->
+    <aside class="card" aria-labelledby="bookh" id="book">
+      <h2 id="bookh" style="margin:0 0 10px">Book Your Shipment</h2>
+      <p class="small">Fill out the form below — we’ll send a quote within 1 hour.</p>
+
+      <!-- Google Form Embed -->
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfWXc294TFtavjMUsvQ4hn6JcAHTHiCzBxo4yH3ki7yvUswww/viewform?embedded=true" 
+      width="100%" height="856" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    </aside>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="mt">
+    <div class="card">
+      <h2>How it Works</h2>
+      <div style="display:flex; gap:12px; margin-top:12px; flex-wrap:wrap">
+        <div style="flex:1; min-width:220px">
+          <h4 style="margin:4px 0">1) Booking</h4>
+          <p class="small">Fill the form here or send details on WhatsApp.</p>
+        </div>
+        <div style="flex:1; min-width:220px">
+          <h4 style="margin:4px 0">2) Get Rate & ETA</h4>
+          <p class="small">We connect with transporters to get you the best and most reliable option.</p>
+        </div>
+        <div style="flex:1; min-width:220px">
+          <h4 style="margin:4px 0">3) Pickup & Delivery</h4>
+          <p class="small">Partner transporter picks up goods from your location and delivers them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner signup -->
+  <section id="partner" class="mt">
+    <div class="card">
+      <h2>Become a Transporter / Partner</h2>
+      <p class="small">If you own a truck/tempo and want to partner with us, fill the form below — we’ll send you work opportunities.</p>
+
+      <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap">
+        <input style="flex:1; min-width:180px; padding:10px;border-radius:8px;border:1px solid #e6eef8" placeholder="Owner Name" id="pr_name">
+        <input style="flex:1; min-width:180px; padding:10px;border-radius:8px;border:1px solid #e6eef8" placeholder="Mobile / WhatsApp" id="pr_phone">
+        <input style="flex:1; min-width:180px; padding:10px;border-radius:8px;border:1px solid #e6eef8" placeholder="Vehicle Type (Truck/Tempo)" id="pr_vehicle">
+        <button class="primary" onclick="partnerSignup()">Sign Up</button>
+      </div>
+      <div id="partnerMsg" class="small mt" style="color:green;display:none">Thank you — our team will contact you soon.</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="mt">
+    <div class="card">
+      <h2>Contact Us</h2>
+      <div style="display:flex; gap:18px; align-items:center; flex-wrap:wrap">
+        <div style="flex:1; min-width:220px">
+          <p style="margin:6px 0"><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+          <p style="margin:6px 0"><strong>Email:</strong> hello@deogamtraders.example</p>
+          <p style="margin:6px 0"><strong>WhatsApp:</strong> +91-XXXXXXXXXX</p>
+        </div>
+        <div style="flex:1; min-width:240px">
+          <p class="small">Address: Your Office / City, State</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="yr"></span> Deogam Traders • Built with care • Terms apply
+  </footer>
+</main>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  function partnerSignup(){
+    const n = document.getElementById('pr_name').value.trim();
+    const p = document.getElementById('pr_phone').value.trim();
+    const v = document.getElementById('pr_vehicle').value.trim();
+    if(!n || !p || !v){ alert('Please fill all fields'); return; }
+    document.getElementById('partnerMsg').style.display = 'block';
+    document.getElementById('pr_name').value = '';
+    document.getElementById('pr_phone').value = '';
+    document.getElementById('pr_vehicle').value = '';
+  }
+</script>
+
+</body>
+</html>
